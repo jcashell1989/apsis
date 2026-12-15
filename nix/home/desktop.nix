@@ -47,7 +47,9 @@ let
       brightnessctl
       coreutils
       gawk
+      gnugrep
       playerctl
+      quickshell
       wireplumber
     ];
     text = ''
