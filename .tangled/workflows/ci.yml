@@ -1,0 +1,15 @@
+when:
+  - event: ["push", "pull_request"]
+    branch: ["main"]
+
+engine: "nixery"
+
+dependencies:
+  nixpkgs:
+    - python3
+    - git
+
+steps:
+  - name: "Validate wallpaper generator syntax"
+    command: |
+      python3 -m py_compile assets/wallpapers/generate.py

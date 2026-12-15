@@ -1,0 +1,14 @@
+singleton Config 1.0 Config.qml
+WallpaperLayer 1.0 WallpaperLayer.qml
+WeatherWidget 1.0 WeatherWidget.qml
+TopBar 1.0 TopBar.qml
+RadialTaskbar 1.0 RadialTaskbar.qml
+Sidebar 1.0 Sidebar.qml
+Launcher 1.0 Launcher.qml
+ControlPanel 1.0 ControlPanel.qml
+PolarityFolio 1.0 PolarityFolio.qml
+CalendarPopover 1.0 CalendarPopover.qml
+PowerMenu 1.0 PowerMenu.qml
+Notifications 1.0 Notifications.qml
+OsdBar 1.0 OsdBar.qml
+LockScreen 1.0 LockScreen.qml
