@@ -28,6 +28,10 @@ let
   };
 in
 {
+  imports = [
+    ./theme.nix
+  ];
+
   options.apsis.shell = {
     enable = lib.mkOption {
       type = lib.types.bool;

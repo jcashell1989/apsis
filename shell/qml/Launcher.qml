@@ -76,7 +76,11 @@ PanelWindow {
         if (activeTab === "PINNED") {
             list = all.filter(app => {
                 const n = (app.name || "").toLowerCase();
-                return pinnedNames.some(p => n.indexOf(p) >= 0);
+                const id = (app.id || "").toLowerCase();
+                return pinnedNames.some(p => {
+                    const needle = String(p).toLowerCase();
+                    return needle.length > 0 && (n.indexOf(needle) >= 0 || id.indexOf(needle) >= 0);
+                });
             });
         }
         if (q.length > 0) {
